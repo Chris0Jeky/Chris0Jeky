@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-11-21T22:12:49.420Z`.
-Window: `2024-11-21` → `2026-11-21` (731 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-06T23:25:55.413Z`.
+Window: `2024-12-09` → `2026-12-06` (728 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -10,14 +10,14 @@ Window: `2024-11-21` → `2026-11-21` (731 days).
 
 - **Repository:** `chris0jeky/local-asset-studio`
 - **Lifecycle:** Active
-- **CI:** Passing (`check.yml`)
+- **CI:** Stale result (`check.yml`)
 - **Description:** Local creative workshop: image\-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples
-- **Stats:** 6 stars · 147 open issues/PRs
+- **Stats:** 5 stars · 151 open issues/PRs
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/local-asset-studio) — observed
-- [CI](https://github.com/Chris0Jeky/local-asset-studio/actions/runs/44416207807) — observed
+- [CI](https://github.com/Chris0Jeky/local-asset-studio/actions/runs/46012043982) — observed
 - [Docs](https://github.com/Chris0Jeky/local-asset-studio#readme) — configured
 
 ## NavSentinel
@@ -40,7 +40,7 @@ Window: `2024-11-21` → `2026-11-21` (731 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 117 open issues/PRs
+- **Stats:** 2 stars · 120 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
@@ -59,7 +59,7 @@ Window: `2024-11-21` → `2026-11-21` (731 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`observatory.yml`)
 - **Description:** Operations desk for bounded product signals, synthetic checks, release context and reviewed development evidence; includes a frozen feed workbench\.
-- **Stats:** 2 stars · 19 open issues/PRs
+- **Stats:** 2 stars · 20 open issues/PRs
 
 ### Actions
 

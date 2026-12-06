@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-11-21T22:12:49.420Z",
+  "generatedAt": "2026-12-06T23:25:55.413Z",
   "window": {
-    "from": "2024-11-21",
-    "to": "2026-11-21",
-    "days": 731,
-    "observedDays": 731,
+    "from": "2024-12-09",
+    "to": "2026-12-06",
+    "days": 728,
+    "observedDays": 728,
     "complete": true
   },
   "projects": [
@@ -19,15 +19,15 @@
       "description": "Local creative workshop: image-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples",
       "lifecycle": "active",
       "primaryLanguage": "Python",
-      "stars": 6,
+      "stars": 5,
       "forks": 0,
-      "openIssuesAndPullRequests": 147,
-      "pushedAt": "2026-11-18T22:56:00Z",
+      "openIssuesAndPullRequests": 151,
+      "pushedAt": "2026-12-05T01:39:07Z",
       "ci": {
-        "state": "passing",
-        "label": "Passing",
+        "state": "stale",
+        "label": "Stale result",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/44416207807"
+        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/46012043982"
       },
       "actions": [
         {
@@ -41,7 +41,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/44416207807",
+          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/46012043982",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -109,8 +109,8 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 117,
-      "pushedAt": "2026-11-13T23:13:42Z",
+      "openIssuesAndPullRequests": 120,
+      "pushedAt": "2026-12-01T20:13:56Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",
@@ -194,8 +194,8 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 19,
-      "pushedAt": "2026-11-11T19:04:37Z",
+      "openIssuesAndPullRequests": 20,
+      "pushedAt": "2026-11-25T19:52:39Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",
@@ -239,7 +239,7 @@
       "stars": 1,
       "forks": 0,
       "openIssuesAndPullRequests": 49,
-      "pushedAt": "2026-11-09T07:13:53Z",
+      "pushedAt": "2026-11-30T07:25:51Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",
