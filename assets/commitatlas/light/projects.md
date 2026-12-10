@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-07T17:11:28.619Z`.
-Window: `2024-12-09` → `2026-12-07` (729 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-10T20:58:28.001Z`.
+Window: `2024-12-10` → `2026-12-10` (731 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -12,7 +12,7 @@ Window: `2024-12-09` → `2026-12-07` (729 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`check.yml`)
 - **Description:** Local creative workshop: image\-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples
-- **Stats:** 5 stars · 151 open issues/PRs
+- **Stats:** 5 stars · 152 open issues/PRs
 
 ### Actions
 
@@ -26,7 +26,7 @@ Window: `2024-12-09` → `2026-12-07` (729 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
-- **Stats:** 2 stars · 122 open issues/PRs
+- **Stats:** 2 stars · 123 open issues/PRs
 
 ### Actions
 
@@ -40,7 +40,7 @@ Window: `2024-12-09` → `2026-12-07` (729 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 120 open issues/PRs
+- **Stats:** 2 stars · 121 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
@@ -71,15 +71,15 @@ Window: `2024-12-09` → `2026-12-07` (729 days).
 
 - **Repository:** `chris0jeky/CommitAtlas`
 - **Lifecycle:** Active
-- **CI:** Stale result (`ci.yml`)
+- **CI:** Passing (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
-- **Stats:** 1 stars · 49 open issues/PRs
+- **Stats:** 1 stars · 52 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/CommitAtlas) — observed
 - [Website](https://commit-atlas.commit-atlas.workers.dev/) — observed · external host `commit-atlas.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/40813346455) — observed
+- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/48277647862) — observed
 - [Release](https://github.com/Chris0Jeky/CommitAtlas/releases/tag/v0.4.0) — observed
 - [Docs](https://github.com/Chris0Jeky/CommitAtlas#readme) — configured
