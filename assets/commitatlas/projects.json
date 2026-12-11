@@ -3,10 +3,10 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-10T20:58:28.001Z",
+  "generatedAt": "2026-12-11T22:04:16.292Z",
   "window": {
-    "from": "2024-12-10",
-    "to": "2026-12-10",
+    "from": "2024-12-11",
+    "to": "2026-12-11",
     "days": 731,
     "observedDays": 731,
     "complete": true
@@ -22,12 +22,12 @@
       "stars": 5,
       "forks": 0,
       "openIssuesAndPullRequests": 152,
-      "pushedAt": "2026-12-09T23:50:44Z",
+      "pushedAt": "2026-12-11T16:49:16Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/46012043982"
+        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/48829284633"
       },
       "actions": [
         {
@@ -41,7 +41,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/46012043982",
+          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/48829284633",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -65,8 +65,8 @@
       "primaryLanguage": "TypeScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 123,
-      "pushedAt": "2026-12-09T23:50:40Z",
+      "openIssuesAndPullRequests": 124,
+      "pushedAt": "2026-12-11T12:27:26Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",
