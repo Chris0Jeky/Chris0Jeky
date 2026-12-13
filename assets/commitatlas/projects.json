@@ -3,10 +3,10 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-11T22:04:16.292Z",
+  "generatedAt": "2026-12-13T20:01:20.044Z",
   "window": {
-    "from": "2024-12-11",
-    "to": "2026-12-11",
+    "from": "2024-12-13",
+    "to": "2026-12-13",
     "days": 731,
     "observedDays": 731,
     "complete": true
@@ -66,12 +66,12 @@
       "stars": 2,
       "forks": 0,
       "openIssuesAndPullRequests": 124,
-      "pushedAt": "2026-12-11T12:27:26Z",
+      "pushedAt": "2026-12-11T23:36:22Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/44210607751"
+        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/48899249476"
       },
       "actions": [
         {
@@ -85,7 +85,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/44210607751",
+          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/48899249476",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -241,8 +241,8 @@
       "openIssuesAndPullRequests": 52,
       "pushedAt": "2026-12-09T10:09:08Z",
       "ci": {
-        "state": "passing",
-        "label": "Passing",
+        "state": "stale",
+        "label": "Stale result",
         "workflow": "ci.yml",
         "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/48277647862"
       },
