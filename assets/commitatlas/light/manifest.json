@@ -8,47 +8,47 @@
     "to": "2026-12-16",
     "days": 644
   },
-  "generatedAt": "2026-12-16T01:19:33.014Z",
+  "generatedAt": "2026-12-16T23:27:31.951Z",
   "artifacts": [
     {
       "path": "activity-still.svg",
-      "bytes": 17367,
-      "sha256": "3311521392573fd4a7711d93119415bfaa50b38dd672cfa27cea200d660d050b"
+      "bytes": 17371,
+      "sha256": "0da67c5bb559d1b3430691db554dbe9a5d360642c6e8283ee509e0741bf7698b"
     },
     {
       "path": "activity.svg",
-      "bytes": 18584,
-      "sha256": "24bf7012104da2dc1ae4face40eb6e443fd4bbc6e6e28b9e6468b4c157889f2b"
+      "bytes": 18588,
+      "sha256": "ad7a8ad2035937bec37022e94d45dd5d274f188c16178d1a9e8e8239190ada37"
     },
     {
       "path": "atlas-compact-still.svg",
-      "bytes": 23798,
-      "sha256": "de273e61a30a17d34f7f74df0e285a54de4086323d6a276773fc8f5d807241c2"
+      "bytes": 23804,
+      "sha256": "8a5668190a14f7ad0e50ec92c01b48c8c8b45408bca8a6067a936891bd688b96"
     },
     {
       "path": "atlas-compact.svg",
-      "bytes": 25217,
-      "sha256": "bc7cb429a8ac6a8ffe4c69ad13ddfa498bb1e4659f7ddd0a9eee66337b028172"
+      "bytes": 25223,
+      "sha256": "fa42d71cc375303ec467d55d886613aa2054cc4b9fd542393d5bc09d52961c68"
     },
     {
       "path": "atlas-still.svg",
-      "bytes": 23235,
-      "sha256": "4b11f4216c5084f830aa51c368853135d8d6aed81b7597736cd9041011c8b055"
+      "bytes": 23241,
+      "sha256": "211908009faf18e048263ef4f2f1951f1b6950555773c17ff5e253fe59f23b6b"
     },
     {
       "path": "atlas.svg",
-      "bytes": 24659,
-      "sha256": "c941ba6d4cebcb84de0242e42d2a442794f0d4575d89f16a40130e5554ef2090"
+      "bytes": 24665,
+      "sha256": "ab4bbd313ca94abc3f79346198859696979a4d46a6d7249017938e706c3364a0"
     },
     {
       "path": "breakdown.svg",
       "bytes": 4897,
-      "sha256": "1973364993bac872faa77a90459ff464a1e004288aece61f5db18db9519d0ae4"
+      "sha256": "b000067dcc885c3e24986e6636bd34045ece32c95aa8b27dbac7e5ce05e06b20"
     },
     {
       "path": "cadence.svg",
-      "bytes": 5674,
-      "sha256": "9ef6b924cb649d0985e486b8df023e1d2ef31d12346ecc632deaf5fedd0664e3"
+      "bytes": 5678,
+      "sha256": "f526af0c5fd7feb760a35f45a7d83b64f10907ade95833b76f85701257efbb6c"
     },
     {
       "path": "languages.svg",
@@ -63,12 +63,12 @@
     {
       "path": "projects.json",
       "bytes": 9542,
-      "sha256": "2d31019dc5b9e88dc8ecade34da3796986ffe669bd0ba4845249fc0c2b425570"
+      "sha256": "0b63007305ee377b557876f4f387bf1448e9c9fc0fac8499948e56e1906f80e1"
     },
     {
       "path": "projects.md",
       "bytes": 4093,
-      "sha256": "36033dae1b75f7bbbf452e77da494a5b091c0b414dcc402c59a75c02d433c2ec"
+      "sha256": "3eb861b84ec6bf6699c49deee8aea57dfacf37e281cca00d6b99a0f32803aec6"
     },
     {
       "path": "projects.svg",
@@ -83,17 +83,17 @@
     {
       "path": "rhythm.svg",
       "bytes": 5056,
-      "sha256": "fd453cca766a30c4c9c59182424e9ada3f4411cf84452c06997e61ee99fb5c84"
+      "sha256": "2b6311feb02ebaa58ab1ccd17f79c22dff75af24d9884ad1083ae3c7876a6f86"
     },
     {
       "path": "scene-activity-terrain.still.svg",
-      "bytes": 11575,
-      "sha256": "9f5fecaa40593d3c3af3bf9daa1d01b7c977c36518133dee95572f6796f9c67c"
+      "bytes": 11585,
+      "sha256": "4a83d5409b47632b77e3648c7a499f81081e4ec17c3a9e07100636e0cb5aa481"
     },
     {
       "path": "scene-activity-terrain.svg",
-      "bytes": 12246,
-      "sha256": "378818f586732bb292d5f63fd686271e2fda9d5410eed8e2ada2a8cec0012fe7"
+      "bytes": 12256,
+      "sha256": "3db81b0ebd9bfd4bcd650dbf05807177c7fcae85a2866f1a14593349b11f7ead"
     },
     {
       "path": "scene-evidence-coverage.still.svg",
@@ -108,12 +108,12 @@
     {
       "path": "scene-identity-beacon.still.svg",
       "bytes": 5019,
-      "sha256": "649f6f7afd4e0a647ef3e47a52153d93c8bd08866f045261dbeb9c299c7abc72"
+      "sha256": "7092f50cce24dcc92926309ddbdd8687c4b646cc888c55481dc8f2380dd67d8c"
     },
     {
       "path": "scene-identity-beacon.svg",
       "bytes": 6981,
-      "sha256": "2b13b83c497198decc4606be28713c74b8f48fa994b91198c11bba5ad58cd392"
+      "sha256": "a201d6376c6c6b6c1c1e18576863b5cf58fa1faad893200f63bb7558ca74646a"
     },
     {
       "path": "streak.svg",
