@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-13T20:01:20.044Z",
+  "generatedAt": "2026-12-16T01:19:33.014Z",
   "window": {
-    "from": "2024-12-13",
-    "to": "2026-12-13",
-    "days": 731,
-    "observedDays": 731,
+    "from": "2025-03-13",
+    "to": "2026-12-16",
+    "days": 644,
+    "observedDays": 644,
     "complete": true
   },
   "projects": [
@@ -24,8 +24,8 @@
       "openIssuesAndPullRequests": 152,
       "pushedAt": "2026-12-11T16:49:16Z",
       "ci": {
-        "state": "passing",
-        "label": "Passing",
+        "state": "stale",
+        "label": "Stale result",
         "workflow": "check.yml",
         "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/48829284633"
       },
@@ -68,8 +68,8 @@
       "openIssuesAndPullRequests": 124,
       "pushedAt": "2026-12-11T23:36:22Z",
       "ci": {
-        "state": "passing",
-        "label": "Passing",
+        "state": "stale",
+        "label": "Stale result",
         "workflow": "ci.yml",
         "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/48899249476"
       },
@@ -239,7 +239,7 @@
       "stars": 1,
       "forks": 0,
       "openIssuesAndPullRequests": 52,
-      "pushedAt": "2026-12-09T10:09:08Z",
+      "pushedAt": "2026-12-14T07:24:53Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",

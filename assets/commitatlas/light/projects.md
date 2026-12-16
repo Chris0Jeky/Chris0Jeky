@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-13T20:01:20.044Z`.
-Window: `2024-12-13` → `2026-12-13` (731 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-16T01:19:33.014Z`.
+Window: `2025-03-13` → `2026-12-16` (644 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -10,7 +10,7 @@ Window: `2024-12-13` → `2026-12-13` (731 days).
 
 - **Repository:** `chris0jeky/local-asset-studio`
 - **Lifecycle:** Active
-- **CI:** Passing (`check.yml`)
+- **CI:** Stale result (`check.yml`)
 - **Description:** Local creative workshop: image\-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples
 - **Stats:** 5 stars · 152 open issues/PRs
 
@@ -24,7 +24,7 @@ Window: `2024-12-13` → `2026-12-13` (731 days).
 
 - **Repository:** `chris0jeky/NavSentinel`
 - **Lifecycle:** Active
-- **CI:** Passing (`ci.yml`)
+- **CI:** Stale result (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
 - **Stats:** 2 stars · 124 open issues/PRs
 
