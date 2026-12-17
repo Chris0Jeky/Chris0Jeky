@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-16T23:27:31.951Z",
+  "generatedAt": "2026-12-17T11:45:07.253Z",
   "window": {
     "from": "2025-03-13",
-    "to": "2026-12-16",
-    "days": 644,
-    "observedDays": 644,
+    "to": "2026-12-17",
+    "days": 645,
+    "observedDays": 645,
     "complete": true
   },
   "projects": [
@@ -109,13 +109,13 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 121,
-      "pushedAt": "2026-12-09T23:50:48Z",
+      "openIssuesAndPullRequests": 112,
+      "pushedAt": "2026-12-17T09:48:03Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/43094016216"
+        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50024328325"
       },
       "release": {
         "tag": "v0.16.0",
@@ -146,7 +146,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/43094016216",
+          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50024328325",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -238,13 +238,13 @@
       "primaryLanguage": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "openIssuesAndPullRequests": 52,
-      "pushedAt": "2026-12-14T07:24:53Z",
+      "openIssuesAndPullRequests": 40,
+      "pushedAt": "2026-12-17T09:43:02Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/48277647862"
+        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50023407462"
       },
       "release": {
         "tag": "v0.4.0",
@@ -271,7 +271,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/48277647862",
+          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50023407462",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
