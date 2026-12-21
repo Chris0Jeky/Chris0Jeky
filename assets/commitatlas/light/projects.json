@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-17T21:18:08.422Z",
+  "generatedAt": "2026-12-21T23:38:23.441Z",
   "window": {
     "from": "2025-03-13",
-    "to": "2026-12-17",
-    "days": 645,
-    "observedDays": 645,
+    "to": "2026-12-21",
+    "days": 649,
+    "observedDays": 649,
     "complete": true
   },
   "projects": [
@@ -21,13 +21,13 @@
       "primaryLanguage": "Python",
       "stars": 5,
       "forks": 0,
-      "openIssuesAndPullRequests": 152,
-      "pushedAt": "2026-12-11T16:49:16Z",
+      "openIssuesAndPullRequests": 135,
+      "pushedAt": "2026-12-20T23:15:08Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/48829284633"
+        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/50693447087"
       },
       "actions": [
         {
@@ -41,7 +41,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/48829284633",
+          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/50693447087",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -65,13 +65,13 @@
       "primaryLanguage": "TypeScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 124,
-      "pushedAt": "2026-12-11T23:36:22Z",
+      "openIssuesAndPullRequests": 95,
+      "pushedAt": "2026-12-20T00:18:51Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/48899249476"
+        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/50558569387"
       },
       "actions": [
         {
@@ -85,7 +85,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/48899249476",
+          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/50558569387",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -109,13 +109,13 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 112,
-      "pushedAt": "2026-12-17T09:48:03Z",
+      "openIssuesAndPullRequests": 96,
+      "pushedAt": "2026-12-21T20:39:27Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50024328325"
+        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50893985217"
       },
       "release": {
         "tag": "v0.16.0",
@@ -146,7 +146,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50024328325",
+          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/50893985217",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -194,13 +194,13 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 20,
-      "pushedAt": "2026-11-25T19:52:39Z",
+      "openIssuesAndPullRequests": 17,
+      "pushedAt": "2026-12-19T21:05:30Z",
       "ci": {
-        "state": "stale",
-        "label": "Stale result",
+        "state": "passing",
+        "label": "Passing",
         "workflow": "observatory.yml",
-        "url": "https://github.com/Chris0Jeky/Pulseboard/actions/runs/43083778499"
+        "url": "https://github.com/Chris0Jeky/Pulseboard/actions/runs/50539638921"
       },
       "actions": [
         {
@@ -214,7 +214,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/Pulseboard/actions/runs/43083778499",
+          "url": "https://github.com/Chris0Jeky/Pulseboard/actions/runs/50539638921",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -238,13 +238,13 @@
       "primaryLanguage": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "openIssuesAndPullRequests": 40,
-      "pushedAt": "2026-12-17T09:43:02Z",
+      "openIssuesAndPullRequests": 44,
+      "pushedAt": "2026-12-21T07:25:19Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50023407462"
+        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50579622371"
       },
       "release": {
         "tag": "v0.4.0",
@@ -271,7 +271,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50023407462",
+          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/50579622371",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
