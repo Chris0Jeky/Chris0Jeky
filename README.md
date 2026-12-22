@@ -82,9 +82,9 @@ A local creative workflow studio above ComfyUI for generative images, reference 
 <tr>
 <td width="50%" valign="top">
 
-#### [NavSentinel](https://github.com/Chris0Jeky/NavSentinel)
+#### [Heedline](https://github.com/Chris0Jeky/NavSentinel)
 
-A local-first Chrome MV3 interaction guard for deceptive navigation, risky submissions, DoubleClickjacking, ClickFix-style traps, and other browser actions where visible intent can diverge from the committed result.
+Called NavSentinel until September 2026; the repository keeps the old name. A local-first Chrome MV3 interaction guard for deceptive navigation, risky submissions, DoubleClickjacking, ClickFix-style traps, and other browser actions where visible intent can diverge from the committed result.
 
 **Now:** pre-alpha and controlled dogfooding only; focused on strict authority binding, replayable attack/benign evidence, measured quietness, and release integrity—not efficacy claims.
 
@@ -97,7 +97,7 @@ A local-first Chrome MV3 interaction guard for deceptive navigation, risky submi
 
 An offline-first illustrated puzzle cabinet, mystery collection, and local authoring workshop. It combines versioned logic puzzles, explainable deductions, durable local saves, Wrenmere, Quiet Wing, and a deliberate mobile path.
 
-**Now:** browser/PWA release 0.11.3 with 355 puzzles across thirteen families; Capacitor/Android is planned and architected, not yet claimed as shipped.
+**Now:** browser/PWA release 0.16.0 with 612 puzzles across thirteen families; a Capacitor/Android preview is in the source, and there is no Android release yet.
 
 [Play](https://alibi-after-hours-preview.commit-atlas.workers.dev/) · [Latest release](https://github.com/Chris0Jeky/Alibi/releases/latest) · [Roadmap](https://github.com/Chris0Jeky/Alibi/blob/main/ROADMAP.md)
 
@@ -110,7 +110,7 @@ An offline-first illustrated puzzle cabinet, mystery collection, and local autho
 
 A compact operations desk that combines bounded product signals, synthetic checks, release context, and reviewed development evidence into evidence-backed next checks rather than automatic reactions.
 
-**Now:** hosted Cloudflare Worker/D1 Desk; collection is explicitly allowlisted to a small consented Alibi pilot while other integrations remain inert.
+**Now:** hosted Cloudflare Worker/D1 Desk; collection is explicitly allowlisted to seven of my public sites, Alibi and this portfolio among them.
 
 [Open the Desk](https://pulseboard-observatory.commit-atlas.workers.dev/) · [Architecture](https://github.com/Chris0Jeky/Pulseboard/blob/main/observatory/docs/DESK_ARCHITECTURE.md)
 
@@ -121,7 +121,7 @@ A compact operations desk that combines bounded product signals, synthetic check
 
 Source-backed GitHub analytics, deterministic README graphics, project-health views, and a live portfolio Studio with explicit freshness, provenance, and no invented rankings.
 
-**Now:** v0.4.0; eight hosted card routes, ten static card types, last-good public snapshots, dark/light bundles, manifests, and an evidence-gated expansion path for maps, scenes, motion, and reviewed projections.
+**Now:** v0.4.0; eight hosted card routes, ten static card types, last-good public snapshots, dark/light bundles, manifests, and the still and animated scenes on this page.
 
 [Live Studio](https://commit-atlas.commit-atlas.workers.dev/studio) · [Latest release](https://github.com/Chris0Jeky/CommitAtlas/releases/latest)
 
