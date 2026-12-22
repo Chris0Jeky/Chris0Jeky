@@ -216,7 +216,7 @@ The catalogue below is the last committed credential-free CommitAtlas snapshot. 
 
 ## Experience and working principles
 
-- Integrated automated security scanning into roughly 72 AWS CI/CD pipelines using Jenkins, Bash, Groovy, Nmap, and versioned expected-port evidence.
+- Extended automated Nmap port scanning to the Jenkins pipelines that deploy to AWS at GE Digital, across 72 products and about 140 pipelines, using Bash, Groovy, and versioned expected-port evidence.
 - Published multi-agent simulation and game-theory research through the N-person Prisoner’s Dilemma project and SGAI-AI 2025.
 - Build products end to end: product direction, architecture, implementation, tests, CI, release evidence, operations, and user experience.
 - Prefer designs where people can see what changed, why it changed, what is uncertain, and how to recover.
