@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-23T21:58:28.430Z`.
-Window: `2025-03-13` → `2026-12-23` (651 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-24T22:01:22.644Z`.
+Window: `2025-03-13` → `2026-12-24` (652 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -26,12 +26,12 @@ Window: `2025-03-13` → `2026-12-23` (651 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
-- **Stats:** 2 stars · 95 open issues/PRs
+- **Stats:** 2 stars · 92 open issues/PRs
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/NavSentinel) — observed
-- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/51443885995) — observed
+- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/51501168205) — observed
 - [Docs](https://github.com/Chris0Jeky/NavSentinel#readme) — configured
 
 ## Alibi
@@ -47,7 +47,7 @@ Window: `2025-03-13` → `2026-12-23` (651 days).
 
 - [Source](https://github.com/Chris0Jeky/Alibi) — observed
 - [Website](https://alibi-after-hours-preview.commit-atlas.workers.dev/) — observed · external host `alibi-after-hours-preview.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/51422100410) — observed
+- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/51485334938) — observed
 - [Release](https://github.com/Chris0Jeky/Alibi/releases/tag/v0.16.0) — observed
 - [Release download](https://github.com/Chris0Jeky/Alibi/releases/download/v0.16.0/alibi-deluxe-cloudflare.zip) — observed
 - [Docs](https://github.com/Chris0Jeky/Alibi#readme) — configured
