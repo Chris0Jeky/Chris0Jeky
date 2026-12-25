@@ -1,6 +1,6 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-25T12:21:08.917Z`.
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-25T21:58:28.040Z`.
 Window: `2025-03-13` → `2026-12-25` (653 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
@@ -12,7 +12,7 @@ Window: `2025-03-13` → `2026-12-25` (653 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** Local creative workshop: image\-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples
-- **Stats:** 5 stars · 140 open issues/PRs
+- **Stats:** 5 stars · 141 open issues/PRs
 
 ### Actions
 
@@ -47,7 +47,7 @@ Window: `2025-03-13` → `2026-12-25` (653 days).
 
 - [Source](https://github.com/Chris0Jeky/Alibi) — observed
 - [Website](https://alibi-after-hours-preview.commit-atlas.workers.dev/) — observed · external host `alibi-after-hours-preview.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/51485334938) — observed
+- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/51843240880) — observed
 - [Release](https://github.com/Chris0Jeky/Alibi/releases/tag/v0.16.0) — observed
 - [Release download](https://github.com/Chris0Jeky/Alibi/releases/download/v0.16.0/alibi-deluxe-cloudflare.zip) — observed
 - [Docs](https://github.com/Chris0Jeky/Alibi#readme) — configured

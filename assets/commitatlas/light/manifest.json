@@ -8,37 +8,37 @@
     "to": "2026-12-25",
     "days": 653
   },
-  "generatedAt": "2026-12-25T12:21:08.917Z",
+  "generatedAt": "2026-12-25T21:58:28.040Z",
   "artifacts": [
     {
       "path": "activity-still.svg",
-      "bytes": 17572,
-      "sha256": "d15563a2f530019bfb07416721a38f034cacf587382fe63598a363d4233610e0"
+      "bytes": 17577,
+      "sha256": "acab35cdc60f9e03766245f7f63a6bdabfaf7ae8b0ff9ca0279df84ab5ee774e"
     },
     {
       "path": "activity.svg",
-      "bytes": 18789,
-      "sha256": "d4a6aaf0e22be090f0fcd27fbd60dfd322f1e89238bb147cc09304b4dba74a64"
+      "bytes": 18794,
+      "sha256": "56786b81e3ff098037918f37de3a202d85ca94050b3f00736a48f94dc0cf89ec"
     },
     {
       "path": "atlas-compact-still.svg",
-      "bytes": 24026,
-      "sha256": "61949c74eff61cbcd751942b981c74795dd7f2aac122bbcfb81f5fc6996eaeee"
+      "bytes": 24028,
+      "sha256": "215df4d2bfede84720d4047d81fc455450c44f9ab9db4fe8a3119a3f63b45292"
     },
     {
       "path": "atlas-compact.svg",
-      "bytes": 25445,
-      "sha256": "e54e735cff693cb182e73b687f27587bafcc55a1053b09e292d91db63a39085d"
+      "bytes": 25447,
+      "sha256": "48f755e53ff602a47703453d9ea1d5eea90b428625e925093641053d8723cadb"
     },
     {
       "path": "atlas-still.svg",
-      "bytes": 23464,
-      "sha256": "5bd8058f48d08e368ff63440b13f1cf27fb8cee702193c9d3fe1fb12c4a8d635"
+      "bytes": 23466,
+      "sha256": "a4c66d83bcd8887e11feefc4975af5469de7b69984717eb3d68592090e076723"
     },
     {
       "path": "atlas.svg",
-      "bytes": 24888,
-      "sha256": "d6c751059fccf8d4f2f42f8404e83a08c1dd6119fdba596343a6e496c8b3e087"
+      "bytes": 24890,
+      "sha256": "bcecdcd249771c1825b91be30f15bd890e63e5d2ac771da7c45809399b7cb751"
     },
     {
       "path": "breakdown.svg",
@@ -47,8 +47,8 @@
     },
     {
       "path": "cadence.svg",
-      "bytes": 5671,
-      "sha256": "87795f4eda3a1233380cac102edd772146d34e62412597ef99f24a586986c0ef"
+      "bytes": 5677,
+      "sha256": "df5deb92cbbfe49de5e5f144105e8d93094f8b8c52471282b558f5762f81fb94"
     },
     {
       "path": "languages.svg",
@@ -63,12 +63,12 @@
     {
       "path": "projects.json",
       "bytes": 9526,
-      "sha256": "f149924275d8c418362d98d9fd69c804693cdeee9dda03628f149bcd2fde7a7a"
+      "sha256": "ecb29fbf78f9589dada54b349c8948bcdd224350f7dc402fb0d682f78c1b4703"
     },
     {
       "path": "projects.md",
       "bytes": 4067,
-      "sha256": "193cf1a99416f404709ce9a8a3ca468fad7d1829cddf9472d235cea1e9353f40"
+      "sha256": "bbd181ec8988918d16043fd6c8e5acbc35d9c52e7dc3dda35bda67277c99cd05"
     },
     {
       "path": "projects.svg",
@@ -82,18 +82,18 @@
     },
     {
       "path": "rhythm.svg",
-      "bytes": 5056,
-      "sha256": "0b33a4fc64f91249c52632c0f89b094c28af0236923640c7954921bdd9d26d2c"
+      "bytes": 5051,
+      "sha256": "e05506c3425c7865100d4ba2d32b0065f8f183bf8b33edc96b15903f9e3c4eae"
     },
     {
       "path": "scene-activity-terrain.still.svg",
-      "bytes": 11680,
-      "sha256": "510c0abb16e83e3ecf514fed03de4fc04591803c526f6e6cc934708b8b53da5a"
+      "bytes": 11672,
+      "sha256": "f37334429815f03909de4837924e9b666462909760d392cdce3fe35ff2698a27"
     },
     {
       "path": "scene-activity-terrain.svg",
-      "bytes": 12351,
-      "sha256": "9752bce9915087b884a20085c148bfa4b08d6e5f22abfbb817df9ff58a55a883"
+      "bytes": 12343,
+      "sha256": "774d6034d92f35633cc4a1f1df750aef442a482a6a299f0de2b7551945531b41"
     },
     {
       "path": "scene-evidence-coverage.still.svg",
@@ -108,12 +108,12 @@
     {
       "path": "scene-identity-beacon.still.svg",
       "bytes": 5019,
-      "sha256": "d291bcd731325c42d5b210ab11794de7081cd0ca9ff9116b00596f2aba5185b4"
+      "sha256": "459b4e45a2e0a02524b7534aaf647b319236b56953d15a295b1291e761c0b0e2"
     },
     {
       "path": "scene-identity-beacon.svg",
       "bytes": 6981,
-      "sha256": "8df4dfc506b8d3cf65fd392f03a0ecc508d9c06ef20f6b887abe336418bb8bfe"
+      "sha256": "0dafcc3f9146b6fde00779b726e695076d99371068a03876127d502fc41e2f9f"
     },
     {
       "path": "streak.svg",
