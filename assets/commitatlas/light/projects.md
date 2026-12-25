@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-24T22:01:22.644Z`.
-Window: `2025-03-13` → `2026-12-24` (652 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-25T12:21:08.917Z`.
+Window: `2025-03-13` → `2026-12-25` (653 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -12,7 +12,7 @@ Window: `2025-03-13` → `2026-12-24` (652 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** Local creative workshop: image\-generation presets, ComfyUI workflows, asset tools, reproducible experiments, and Blender examples
-- **Stats:** 5 stars · 132 open issues/PRs
+- **Stats:** 5 stars · 140 open issues/PRs
 
 ### Actions
 
@@ -26,12 +26,12 @@ Window: `2025-03-13` → `2026-12-24` (652 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
-- **Stats:** 2 stars · 92 open issues/PRs
+- **Stats:** 2 stars · 95 open issues/PRs
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/NavSentinel) — observed
-- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/51501168205) — observed
+- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/51695501137) — observed
 - [Docs](https://github.com/Chris0Jeky/NavSentinel#readme) — configured
 
 ## Alibi
@@ -40,7 +40,7 @@ Window: `2025-03-13` → `2026-12-24` (652 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 95 open issues/PRs
+- **Stats:** 2 stars · 102 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
@@ -59,7 +59,7 @@ Window: `2025-03-13` → `2026-12-24` (652 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`observatory.yml`)
 - **Description:** Operations desk for bounded product signals, synthetic checks, release context and reviewed development evidence; includes a frozen feed workbench\.
-- **Stats:** 2 stars · 12 open issues/PRs
+- **Stats:** 2 stars · 13 open issues/PRs
 
 ### Actions
 
@@ -73,7 +73,7 @@ Window: `2025-03-13` → `2026-12-24` (652 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
-- **Stats:** 1 stars · 40 open issues/PRs
+- **Stats:** 1 stars · 49 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
 
 ### Actions
