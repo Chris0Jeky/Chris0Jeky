@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-25T21:58:28.040Z",
+  "generatedAt": "2026-12-26T11:46:00.843Z",
   "window": {
     "from": "2025-03-13",
-    "to": "2026-12-25",
-    "days": 653,
-    "observedDays": 653,
+    "to": "2026-12-26",
+    "days": 654,
+    "observedDays": 654,
     "complete": true
   },
   "projects": [
@@ -21,13 +21,13 @@
       "primaryLanguage": "Python",
       "stars": 5,
       "forks": 0,
-      "openIssuesAndPullRequests": 141,
-      "pushedAt": "2026-12-25T18:25:35Z",
+      "openIssuesAndPullRequests": 137,
+      "pushedAt": "2026-12-26T07:33:13Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51318077247"
+        "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51886639297"
       },
       "actions": [
         {
@@ -41,7 +41,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51318077247",
+          "url": "https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51886639297",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -65,13 +65,13 @@
       "primaryLanguage": "TypeScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 95,
-      "pushedAt": "2026-12-25T18:35:21Z",
+      "openIssuesAndPullRequests": 112,
+      "pushedAt": "2026-12-26T10:16:47Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/51695501137"
+        "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/51884972663"
       },
       "actions": [
         {
@@ -85,7 +85,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/51695501137",
+          "url": "https://github.com/Chris0Jeky/NavSentinel/actions/runs/51884972663",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -109,13 +109,13 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 102,
-      "pushedAt": "2026-12-25T20:25:24Z",
+      "openIssuesAndPullRequests": 117,
+      "pushedAt": "2026-12-26T11:42:29Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "check.yml",
-        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/51843240880"
+        "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/51891096645"
       },
       "release": {
         "tag": "v0.16.0",
@@ -146,7 +146,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/51843240880",
+          "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/51891096645",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
@@ -238,13 +238,13 @@
       "primaryLanguage": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "openIssuesAndPullRequests": 49,
-      "pushedAt": "2026-12-25T12:07:51Z",
+      "openIssuesAndPullRequests": 47,
+      "pushedAt": "2026-12-26T03:31:50Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/51363651159"
+        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/51890840863"
       },
       "release": {
         "tag": "v0.4.0",
@@ -271,7 +271,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/51363651159",
+          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/51890840863",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
