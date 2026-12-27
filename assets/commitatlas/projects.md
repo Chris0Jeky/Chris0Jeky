@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-26T11:46:00.843Z`.
-Window: `2025-03-13` → `2026-12-26` (654 days).
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-27T17:01:27.129Z`.
+Window: `2025-03-13` → `2026-12-27` (655 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -17,21 +17,21 @@ Window: `2025-03-13` → `2026-12-26` (654 days).
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/local-asset-studio) — observed
-- [CI](https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51886639297) — observed
+- [CI](https://github.com/Chris0Jeky/local-asset-studio/actions/runs/51948494853) — observed
 - [Docs](https://github.com/Chris0Jeky/local-asset-studio#readme) — configured
 
 ## NavSentinel
 
 - **Repository:** `chris0jeky/NavSentinel`
 - **Lifecycle:** Active
-- **CI:** Passing (`ci.yml`)
+- **CI:** Pending (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
-- **Stats:** 2 stars · 112 open issues/PRs
+- **Stats:** 2 stars · 111 open issues/PRs
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/NavSentinel) — observed
-- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/51884972663) — observed
+- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/52140268748) — observed
 - [Docs](https://github.com/Chris0Jeky/NavSentinel#readme) — configured
 
 ## Alibi
@@ -40,14 +40,14 @@ Window: `2025-03-13` → `2026-12-26` (654 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 117 open issues/PRs
+- **Stats:** 2 stars · 119 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/Alibi) — observed
 - [Website](https://alibi-after-hours-preview.commit-atlas.workers.dev/) — observed · external host `alibi-after-hours-preview.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/51891096645) — observed
+- [CI](https://github.com/Chris0Jeky/Alibi/actions/runs/52027632056) — observed
 - [Release](https://github.com/Chris0Jeky/Alibi/releases/tag/v0.16.0) — observed
 - [Release download](https://github.com/Chris0Jeky/Alibi/releases/download/v0.16.0/alibi-deluxe-cloudflare.zip) — observed
 - [Docs](https://github.com/Chris0Jeky/Alibi#readme) — configured
@@ -59,19 +59,19 @@ Window: `2025-03-13` → `2026-12-26` (654 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`observatory.yml`)
 - **Description:** Operations desk for bounded product signals, synthetic checks, release context and reviewed development evidence; includes a frozen feed workbench\.
-- **Stats:** 2 stars · 13 open issues/PRs
+- **Stats:** 2 stars · 12 open issues/PRs
 
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/Pulseboard) — observed
-- [CI](https://github.com/Chris0Jeky/Pulseboard/actions/runs/51362459334) — observed
+- [CI](https://github.com/Chris0Jeky/Pulseboard/actions/runs/52138749604) — observed
 - [Docs](https://github.com/Chris0Jeky/Pulseboard#readme) — configured
 
 ## CommitAtlas
 
 - **Repository:** `chris0jeky/CommitAtlas`
 - **Lifecycle:** Active
-- **CI:** Passing (`ci.yml`)
+- **CI:** Pending (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
 - **Stats:** 1 stars · 47 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
@@ -80,6 +80,6 @@ Window: `2025-03-13` → `2026-12-26` (654 days).
 
 - [Source](https://github.com/Chris0Jeky/CommitAtlas) — observed
 - [Website](https://commit-atlas.commit-atlas.workers.dev/) — observed · external host `commit-atlas.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/51890840863) — observed
+- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52141731112) — observed
 - [Release](https://github.com/Chris0Jeky/CommitAtlas/releases/tag/v0.4.0) — observed
 - [Docs](https://github.com/Chris0Jeky/CommitAtlas#readme) — configured
