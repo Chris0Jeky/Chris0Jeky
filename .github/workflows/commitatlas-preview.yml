@@ -9,6 +9,7 @@ on:
       - scripts/validate-commitatlas-bundle.mjs
       - scripts/update-project-catalog.mjs
       - scripts/update-commitatlas-image-versions.mjs
+      - scripts/commitatlas-refresh-schedule.mjs
       - tests/**
       - README.md
       - assets/commitatlas/**
@@ -35,7 +36,7 @@ jobs:
 
       - name: Generate public CommitAtlas assets
         id: commitatlas
-        uses: Chris0Jeky/CommitAtlas@63ccb160f2090591eb9289fb4c23f2623c59f128
+        uses: Chris0Jeky/CommitAtlas@f8c776e317f1bd03bbf13de10ae7d0e510b7db22
         with:
           config: .commitatlas.json
 

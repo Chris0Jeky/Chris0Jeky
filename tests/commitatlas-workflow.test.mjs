@@ -74,13 +74,14 @@ test("operating picture states the public-profile boundary and refresh fallback"
   assert.match(readme, /a failed refresh keeps the last good snapshot online/);
 });
 
-test("scheduled refresh runs twelve-hourly even when no public push event is present", async () => {
+test("scheduled refresh has two daily runs and spares even when no public push event is present", async () => {
   const workflow = await readFile(workflowPath, "utf8");
-  assert.match(workflow, /cron: "23 5,17 \* \* \*"/);
+  assert.match(workflow, /cron: "23 5,8,11,17,20,23 \* \* \*"/);
   assert.doesNotMatch(workflow, /has_commits|events\/public|steps\.activity/);
   assert.match(workflow, /push:\n\s+branches: \[main\]/);
   assert.match(workflow, /paths:\n\s+- \.commitatlas\.json\n\s+- \.github\/workflows\/commitatlas\.yml/);
   assert.ok(workflow.includes("      - scripts/update-commitatlas-image-versions.mjs\n"), "merging the updater must trigger a refresh");
+  assert.ok(workflow.includes("      - scripts/commitatlas-refresh-schedule.mjs\n"), "merging the schedule rules must trigger a refresh");
 });
 
 test("ambient density cards have reduced-motion sources before animated sources", async () => {
