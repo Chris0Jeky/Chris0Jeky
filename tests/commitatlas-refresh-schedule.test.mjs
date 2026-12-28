@@ -23,7 +23,7 @@ function run(mode, ageHours, env) {
   try {
     mkdirSync(path.join(root, "assets/commitatlas"), { recursive: true });
     writeFileSync(path.join(root, "assets/commitatlas/manifest.json"),
-      JSON.stringify({ generatedAt: new Date(Date.now() - ageHours * 3_600_000).toISOString() }));
+      Number.isFinite(ageHours) ? JSON.stringify({ generatedAt: new Date(Date.now() - ageHours * 3_600_000).toISOString() }) : "broken");
     const output = path.join(root, "output.txt");
     writeFileSync(output, "");
     const result = spawnSync(process.execPath, [script, mode], { cwd: root, encoding: "utf8", env: { ...process.env, GITHUB_OUTPUT: output, ...env } });
@@ -41,6 +41,15 @@ test("spare scheduled runs leave fresh cards alone and pick up after a miss", ()
   assert.equal(run("due", 3, { GITHUB_EVENT_NAME: "schedule" }).output, "due=false\n");
   assert.equal(run("due", 12, { GITHUB_EVENT_NAME: "schedule" }).output, "due=true\n");
   assert.equal(run("due", 3, { GITHUB_EVENT_NAME: "push" }).output, "due=true\n");
+});
+
+test("an unreadable manifest lets the refresh repair it", () => {
+  for (const event of ["schedule", "workflow_dispatch"]) {
+    const result = run("due", Number.NaN, { GITHUB_EVENT_NAME: event });
+    assert.equal(result.status, 0, result.text);
+    assert.equal(result.output, "due=true\n");
+  }
+  assert.equal(run("missed", Number.NaN, { FAILURE_CODE: "github_timeout" }).status, 1);
 });
 
 test("a miss because GitHub is slow or busy only fails once the cards are overdue", () => {

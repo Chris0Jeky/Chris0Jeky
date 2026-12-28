@@ -21,23 +21,26 @@ export function judgeMiss({ failureCode, ageHours }) {
     return { fail: true, message: `The refresh failed with ${failureCode || "an unclassified error"}, which trying again will not fix.` };
   }
   if (!(ageHours >= 0 && ageHours < OVERDUE_HOURS)) {
-    return { fail: true, message: `GitHub has not answered (${failureCode}) and the cards are over ${OVERDUE_HOURS} hours old.` };
+    return { fail: true, message: `GitHub has not answered (${failureCode}) and the cards are over ${OVERDUE_HOURS} hours old or have no readable date.` };
   }
   return { fail: false, message: `GitHub did not answer (${failureCode}). The last good cards, ${Math.floor(ageHours)} hours old, stay up and the next scheduled run tries again.` };
 }
 
+/** NaN when the committed manifest is missing or unreadable, which a refresh can repair, so it counts as due. */
 export function snapshotAgeHours(root, now = Date.now()) {
-  const manifest = JSON.parse(fs.readFileSync(path.join(root, "assets/commitatlas/manifest.json"), "utf8"));
-  const generated = Date.parse(manifest.generatedAt);
-  if (!Number.isFinite(generated)) throw new Error("The committed manifest has no generatedAt time");
-  return (now - generated) / HOUR;
+  try {
+    const manifest = JSON.parse(fs.readFileSync(path.join(root, "assets/commitatlas/manifest.json"), "utf8"));
+    return (now - Date.parse(manifest.generatedAt)) / HOUR;
+  } catch {
+    return Number.NaN;
+  }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const ageHours = snapshotAgeHours(process.cwd());
   if (process.argv[2] === "due") {
     const due = isRefreshDue({ event: process.env.GITHUB_EVENT_NAME, ageHours });
-    console.log(`The committed cards are ${ageHours.toFixed(1)} hours old: ${due ? "refreshing" : "still fresh, nothing to do"}.`);
+    console.log(`The committed cards are ${Number.isFinite(ageHours) ? ageHours.toFixed(1) : "an unknown number of"} hours old: ${due ? "refreshing" : "still fresh, nothing to do"}.`);
     fs.appendFileSync(process.env.GITHUB_OUTPUT, `due=${due}\n`);
   } else if (process.argv[2] === "missed") {
     const { fail, message } = judgeMiss({ failureCode: process.env.FAILURE_CODE, ageHours });
