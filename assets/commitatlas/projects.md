@@ -1,6 +1,6 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-28T19:25:21.367Z`.
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-28T19:32:54.478Z`.
 Window: `2025-03-13` → `2026-12-28` (656 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
@@ -71,7 +71,7 @@ Window: `2025-03-13` → `2026-12-28` (656 days).
 
 - **Repository:** `chris0jeky/CommitAtlas`
 - **Lifecycle:** Active
-- **CI:** CI unavailable (`ci.yml`)
+- **CI:** Passing (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
 - **Stats:** 1 stars · 48 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
