@@ -1,6 +1,6 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-28T19:00:56.911Z`.
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-28T19:25:21.367Z`.
 Window: `2025-03-13` → `2026-12-28` (656 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
@@ -40,7 +40,7 @@ Window: `2025-03-13` → `2026-12-28` (656 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 105 open issues/PRs
+- **Stats:** 2 stars · 106 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
@@ -71,7 +71,7 @@ Window: `2025-03-13` → `2026-12-28` (656 days).
 
 - **Repository:** `chris0jeky/CommitAtlas`
 - **Lifecycle:** Active
-- **CI:** Pending (`ci.yml`)
+- **CI:** CI unavailable (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
 - **Stats:** 1 stars · 48 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
@@ -80,6 +80,6 @@ Window: `2025-03-13` → `2026-12-28` (656 days).
 
 - [Source](https://github.com/Chris0Jeky/CommitAtlas) — observed
 - [Website](https://commit-atlas.commit-atlas.workers.dev/) — observed · external host `commit-atlas.commit-atlas.workers.dev`
-- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52363884868) — observed
+- [CI](https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52368197621) — observed
 - [Release](https://github.com/Chris0Jeky/CommitAtlas/releases/tag/v0.4.0) — observed
 - [Docs](https://github.com/Chris0Jeky/CommitAtlas#readme) — configured

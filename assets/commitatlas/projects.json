@@ -3,7 +3,7 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2026-12-28T19:00:56.911Z",
+  "generatedAt": "2026-12-28T19:25:21.367Z",
   "window": {
     "from": "2025-03-13",
     "to": "2026-12-28",
@@ -109,8 +109,8 @@
       "primaryLanguage": "JavaScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 105,
-      "pushedAt": "2026-12-28T17:17:09Z",
+      "openIssuesAndPullRequests": 106,
+      "pushedAt": "2026-12-28T19:15:06Z",
       "ci": {
         "state": "passing",
         "label": "Passing",
@@ -239,12 +239,12 @@
       "stars": 1,
       "forks": 0,
       "openIssuesAndPullRequests": 48,
-      "pushedAt": "2026-12-28T19:00:40Z",
+      "pushedAt": "2026-12-28T19:25:01Z",
       "ci": {
-        "state": "pending",
-        "label": "Pending",
+        "state": "unavailable",
+        "label": "CI unavailable",
         "workflow": "ci.yml",
-        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52363884868"
+        "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52368197621"
       },
       "release": {
         "tag": "v0.4.0",
@@ -271,7 +271,7 @@
         {
           "kind": "ci",
           "label": "CI",
-          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52363884868",
+          "url": "https://github.com/Chris0Jeky/CommitAtlas/actions/runs/52368197621",
           "origin": "snapshot",
           "host": "github.com",
           "external": false
