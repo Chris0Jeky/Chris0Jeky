@@ -8,8 +8,11 @@ on:
       - .commitatlas.json
       - .github/workflows/commitatlas.yml
       - scripts/update-commitatlas-image-versions.mjs
+      - scripts/commitatlas-refresh-schedule.mjs
   schedule:
-    - cron: "23 5,17 * * *"
+    # Two refreshes a day. The other four runs are spares: they stop at once while the cards are fresh, and
+    # after a miss they try again later on a different machine.
+    - cron: "23 5,8,11,17,20,23 * * *"
 
 permissions:
   contents: write
@@ -26,30 +29,52 @@ jobs:
     steps:
       - name: Check out profile repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          # A run that queued behind another must see the cards that one published.
+          ref: main
+
+      - name: Check whether the cards are due
+        id: schedule
+        shell: bash
+        run: node scripts/commitatlas-refresh-schedule.mjs due
 
       - name: Generate public CommitAtlas assets
         id: commitatlas
-        # CommitAtlas branch release/profile-refresh: the cards as they were at 2177748, plus a second try when
-        # GitHub's contribution calendar answers 502, 503 or 504.
-        uses: Chris0Jeky/CommitAtlas@63ccb160f2090591eb9289fb4c23f2623c59f128
+        if: steps.schedule.outputs.due == 'true'
+        # The next step judges a scheduled miss. A refresh that someone asked for fails right here.
+        continue-on-error: ${{ github.event_name == 'schedule' }}
+        # CommitAtlas branch release/profile-refresh: the cards as they were at 2177748, plus more tries while
+        # GitHub is still building the contribution calendar, and a failure-code output.
+        uses: Chris0Jeky/CommitAtlas@f8c776e317f1bd03bbf13de10ae7d0e510b7db22
         with:
           config: .commitatlas.json
 
+      - name: Judge a missed refresh
+        if: steps.commitatlas.outcome == 'failure'
+        shell: bash
+        env:
+          FAILURE_CODE: ${{ steps.commitatlas.outputs.failure-code }}
+        run: node scripts/commitatlas-refresh-schedule.mjs missed
+
       - name: Validate complete paired bundle
+        if: steps.commitatlas.outcome == 'success'
         shell: bash
         env:
           COMMITATLAS_OUTPUTS_JSON: ${{ toJSON(steps.commitatlas.outputs) }}
         run: node scripts/validate-commitatlas-bundle.mjs
 
       - name: Update generated selected work catalog
+        if: steps.commitatlas.outcome == 'success'
         shell: bash
         run: node scripts/update-project-catalog.mjs README.md assets/commitatlas/projects.json
 
       - name: Version generated CommitAtlas image URLs
+        if: steps.commitatlas.outcome == 'success'
         shell: bash
         run: node scripts/update-commitatlas-image-versions.mjs
 
       - name: Commit refreshed public assets
+        if: steps.commitatlas.outcome == 'success'
         shell: bash
         run: |
           git add -- README.md assets/commitatlas
