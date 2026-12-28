@@ -8,37 +8,37 @@
     "to": "2026-12-28",
     "days": 656
   },
-  "generatedAt": "2026-12-28T19:32:54.478Z",
+  "generatedAt": "2026-12-28T19:40:39.082Z",
   "artifacts": [
     {
       "path": "activity-still.svg",
-      "bytes": 17857,
-      "sha256": "6d7b0a7afa0e41d12c434311b9bdb69d793bb3f872554c3e0731eb195f4c134c"
+      "bytes": 17849,
+      "sha256": "d7b502d6400dd3a8ccdbad9b1aade17ad85ee0d57956e08a73bb020903f21091"
     },
     {
       "path": "activity.svg",
-      "bytes": 19074,
-      "sha256": "f637ecd4960f2952c3f90f954126695ff8e59b57f95bc4e5d5eec32178f9ce07"
+      "bytes": 19066,
+      "sha256": "364218e159ea89ca08edfac918fb930a3e634429a4cd91eb5a8e2ea9852e2c9a"
     },
     {
       "path": "atlas-compact-still.svg",
-      "bytes": 24318,
-      "sha256": "8447cbcd82e0d7bc99c5ce9d64805cfc040239bcccb321859664638a8cecdc10"
+      "bytes": 24298,
+      "sha256": "3b32acd8ca957fd2e35a0f19acc8041258e687893851c63654c58a49e065a2ba"
     },
     {
       "path": "atlas-compact.svg",
-      "bytes": 25737,
-      "sha256": "a93d4eccf8854ac56a839715401152c568347b29f8f84c7c69f1111f34c6769c"
+      "bytes": 25717,
+      "sha256": "6c713e0cc52b8e30bd1468368ac9133088567a3651f0fa3069bb79e57fffd2f6"
     },
     {
       "path": "atlas-still.svg",
-      "bytes": 23756,
-      "sha256": "7cec02c78b19bbbb7c87ea3cd7d9e002f322fd9d8aa74825bbf5069fef370e4c"
+      "bytes": 23736,
+      "sha256": "d41dc1561a55149b99eb05569844477e0263548e64480c1afabe8fbf132a288c"
     },
     {
       "path": "atlas.svg",
-      "bytes": 25180,
-      "sha256": "c109a6e62e98577b1994dd85dbeb82370439fe6d74f19115879bd8c74050fadd"
+      "bytes": 25160,
+      "sha256": "035136f0b4b8b6081d693190e43201405e17c17716916a0c8e3c1f05225c8806"
     },
     {
       "path": "breakdown.svg",
@@ -47,8 +47,8 @@
     },
     {
       "path": "cadence.svg",
-      "bytes": 5676,
-      "sha256": "4476dd78f2fd2f1538eafac21e7a5ef1edcde2cf5f215a94110f026e3d041480"
+      "bytes": 5675,
+      "sha256": "8c1a44509d1089af035b34379c4b32a915bc344e2c0a44d8b3a3d66a7808d09a"
     },
     {
       "path": "languages.svg",
@@ -63,12 +63,12 @@
     {
       "path": "projects.json",
       "bytes": 9527,
-      "sha256": "53db1ca755cd99ee04b19812006225318c8b2ebc9ba1bb69f71bd82fdafb7e32"
+      "sha256": "e059faac270abd2b7e53e531b68325f3744b1f2a591060a5b197f0544270a70d"
     },
     {
       "path": "projects.md",
       "bytes": 4068,
-      "sha256": "520281aaaf2dd07840dc4d32613b42946a4b13785ac5aa57b5933486f0e80484"
+      "sha256": "edb38aca2d44626ace0210879367e2ad1a3c2738b61cc95ac0f61bbce4e5540f"
     },
     {
       "path": "projects.svg",
@@ -83,17 +83,17 @@
     {
       "path": "rhythm.svg",
       "bytes": 5056,
-      "sha256": "8792bb011af22837303a5ee649b3d2867a25473553a554681a0bd675b31fead0"
+      "sha256": "6935b7e4b806b681be2a180f5d13e105d971adf1578c6cb537fbc178355b32f6"
     },
     {
       "path": "scene-activity-terrain.still.svg",
       "bytes": 11733,
-      "sha256": "b5e18191f2d23a59fdc4a17a73a044acb06dfdb1a6a0ced8693ea10f56f2930d"
+      "sha256": "8d2594e38563a9dd3f2f7fbbe4c92e566fd15b89d4574f9a5e954e22436e0766"
     },
     {
       "path": "scene-activity-terrain.svg",
       "bytes": 12404,
-      "sha256": "301f614a8419d85984feee35fec0078bb892a52e63602b02e17e1a0391211129"
+      "sha256": "58ed9bcc1d3ea96e06a41462753a49ba696a6cd7bebf032127d760b6833aa2fe"
     },
     {
       "path": "scene-evidence-coverage.still.svg",
@@ -108,12 +108,12 @@
     {
       "path": "scene-identity-beacon.still.svg",
       "bytes": 5019,
-      "sha256": "3798b9ccead7a104886513da341fdc3a4d9c628a51cb120426ff5066524fc5e4"
+      "sha256": "d855c6a324cea59736cde1299b7e774b4f0531bc0b9cc35b2909e9662be6218e"
     },
     {
       "path": "scene-identity-beacon.svg",
       "bytes": 6981,
-      "sha256": "928e5f1b06e57556cfa4d89cf7ab4a8a089d87aef984515c3a2609fc5c5de411"
+      "sha256": "9bb60111c7c6b21db5d452315d0cdce84a33f3ed8a74e0a28e97e07e8a84ea4d"
     },
     {
       "path": "streak.svg",
