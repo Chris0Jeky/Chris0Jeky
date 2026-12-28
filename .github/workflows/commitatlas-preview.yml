@@ -36,7 +36,7 @@ jobs:
 
       - name: Generate public CommitAtlas assets
         id: commitatlas
-        uses: Chris0Jeky/CommitAtlas@f8c776e317f1bd03bbf13de10ae7d0e510b7db22
+        uses: Chris0Jeky/CommitAtlas@ce8fe488a6397b2214ad81a2236321ca6029f645
         with:
           config: .commitatlas.json
 
