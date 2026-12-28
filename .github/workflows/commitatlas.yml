@@ -45,7 +45,7 @@ jobs:
         continue-on-error: ${{ github.event_name == 'schedule' }}
         # CommitAtlas branch release/profile-refresh: the cards as they were at 2177748, plus more tries while
         # GitHub is still building the contribution calendar, and a failure-code output.
-        uses: Chris0Jeky/CommitAtlas@f8c776e317f1bd03bbf13de10ae7d0e510b7db22
+        uses: Chris0Jeky/CommitAtlas@ce8fe488a6397b2214ad81a2236321ca6029f645
         with:
           config: .commitatlas.json
 
