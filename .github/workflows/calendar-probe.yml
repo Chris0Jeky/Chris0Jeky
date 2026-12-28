@@ -1,0 +1,33 @@
+name: Calendar timing probe (temporary)
+on:
+  push:
+    branches: [claude/refresh-pauses]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Time the public calendar the way the refresh asks for it
+        shell: bash
+        run: |
+          cat > "$RUNNER_TEMP/probe.mjs" <<'JS'
+          const t0 = Date.now(), at = () => ((Date.now() - t0) / 1000).toFixed(1).padStart(6);
+          const sleep = (s) => new Promise((r) => setTimeout(r, s * 1000));
+          async function get(label, url, accept) {
+            const s = Date.now();
+            try {
+              const r = await fetch(url, { headers: { Accept: accept, "Accept-Language": "en-US,en;q=0.9", "User-Agent": "CommitAtlas/0.2 (+https://github.com/Chris0Jeky/CommitAtlas)" } });
+              const body = await r.text();
+              console.log(at(), label, r.status, ((Date.now() - s) / 1000).toFixed(1) + "s", body.length + "b", "retry-after=" + r.headers.get("retry-after"), "cache=" + r.headers.get("cache-control"), r.headers.get("x-ratelimit-remaining") ?? "", r.ok ? "" : JSON.stringify(body.replace(/<style[\s\S]*?<\/style>|<[^>]+>/g, " ").replace(/\s+/g, " ").slice(0, 160)));
+              return r.status;
+            } catch (e) { console.log(at(), label, "ERR", String(e), String(e.cause ?? "")); return 0; }
+          }
+          const cal = (y) => `https://github.com/users/Chris0Jeky/contributions?from=${y}-01-01&to=${y}-12-31`;
+          for (const round of [1, 2, 3]) {
+            for (let i = 1; i <= 45; i++) { if (await get(`r${round} 2026 try${i}`, cal(2026), "text/html") === 200) break; await sleep(2); }
+            await sleep(round === 1 ? 60 : 120);
+          }
+          JS
+          node "$RUNNER_TEMP/probe.mjs"
