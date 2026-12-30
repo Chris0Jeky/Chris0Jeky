@@ -1,6 +1,6 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2026-12-30T12:57:56.409Z`.
+Generated for **Chris0Jeky** from public GitHub data at `2026-12-30T22:49:41.539Z`.
 Window: `2025-03-13` → `2026-12-30` (658 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
@@ -31,7 +31,7 @@ Window: `2025-03-13` → `2026-12-30` (658 days).
 ### Actions
 
 - [Source](https://github.com/Chris0Jeky/NavSentinel) — observed
-- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/52678020925) — observed
+- [CI](https://github.com/Chris0Jeky/NavSentinel/actions/runs/52786261393) — observed
 - [Docs](https://github.com/Chris0Jeky/NavSentinel#readme) — configured
 
 ## Alibi
@@ -40,7 +40,7 @@ Window: `2025-03-13` → `2026-12-30` (658 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
-- **Stats:** 2 stars · 96 open issues/PRs
+- **Stats:** 2 stars · 97 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
 
 ### Actions
@@ -57,7 +57,7 @@ Window: `2025-03-13` → `2026-12-30` (658 days).
 
 - **Repository:** `chris0jeky/Pulseboard`
 - **Lifecycle:** Active
-- **CI:** Passing (`observatory.yml`)
+- **CI:** Stale result (`observatory.yml`)
 - **Description:** Operations desk for bounded product signals, synthetic checks, release context and reviewed development evidence; includes a frozen feed workbench\.
 - **Stats:** 2 stars · 13 open issues/PRs
 
