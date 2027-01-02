@@ -3,12 +3,12 @@
   "generator": "CommitAtlas",
   "user": "Chris0Jeky",
   "source": "github-public-rest",
-  "generatedAt": "2027-01-01T22:48:30.010Z",
+  "generatedAt": "2027-01-02T12:25:01.899Z",
   "window": {
     "from": "2025-03-13",
-    "to": "2027-01-01",
-    "days": 660,
-    "observedDays": 660,
+    "to": "2027-01-02",
+    "days": 661,
+    "observedDays": 661,
     "complete": true
   },
   "projects": [
@@ -65,7 +65,7 @@
       "primaryLanguage": "TypeScript",
       "stars": 2,
       "forks": 0,
-      "openIssuesAndPullRequests": 96,
+      "openIssuesAndPullRequests": 94,
       "pushedAt": "2026-12-30T15:58:10Z",
       "ci": {
         "state": "passing",
@@ -112,8 +112,8 @@
       "openIssuesAndPullRequests": 97,
       "pushedAt": "2027-01-01T15:25:42Z",
       "ci": {
-        "state": "passing",
-        "label": "Passing",
+        "state": "stale",
+        "label": "Stale result",
         "workflow": "check.yml",
         "url": "https://github.com/Chris0Jeky/Alibi/actions/runs/52635595384"
       },
@@ -238,8 +238,8 @@
       "primaryLanguage": "TypeScript",
       "stars": 1,
       "forks": 0,
-      "openIssuesAndPullRequests": 56,
-      "pushedAt": "2026-12-30T02:24:12Z",
+      "openIssuesAndPullRequests": 60,
+      "pushedAt": "2027-01-02T08:43:50Z",
       "ci": {
         "state": "stale",
         "label": "Stale result",

@@ -1,7 +1,7 @@
 # Project catalog
 
-Generated for **Chris0Jeky** from public GitHub data at `2027-01-01T22:48:30.010Z`.
-Window: `2025-03-13` → `2027-01-01` (660 days).
+Generated for **Chris0Jeky** from public GitHub data at `2027-01-02T12:25:01.899Z`.
+Window: `2025-03-13` → `2027-01-02` (661 days).
 
 > Source: `github-public-rest`. Links are emitted only when observed in the public snapshot or explicitly configured.
 > A destination outside GitHub's own hosts is labelled with its hostname; CommitAtlas does not vouch for it.
@@ -26,7 +26,7 @@ Window: `2025-03-13` → `2027-01-01` (660 days).
 - **Lifecycle:** Active
 - **CI:** Passing (`ci.yml`)
 - **Description:** Heedline \(pre\-alpha\): a local\-first Chrome MV3 guard for deceptive navigation and risky browser actions, with inspectable decisions and no runtime network lookup\.
-- **Stats:** 2 stars · 96 open issues/PRs
+- **Stats:** 2 stars · 94 open issues/PRs
 
 ### Actions
 
@@ -38,7 +38,7 @@ Window: `2025-03-13` → `2027-01-01` (660 days).
 
 - **Repository:** `chris0jeky/Alibi`
 - **Lifecycle:** Active
-- **CI:** Passing (`check.yml`)
+- **CI:** Stale result (`check.yml`)
 - **Description:** An offline\-first illustrated puzzle cabinet with explainable logic puzzles, mystery casebooks, local authoring and device\-local saves\. No account required\.
 - **Stats:** 2 stars · 97 open issues/PRs
 - **Release:** 0\.16\.0 · More Sun & Moon, a new Lab, and sturdier saves (`v0.16.0`)
@@ -73,7 +73,7 @@ Window: `2025-03-13` → `2027-01-01` (660 days).
 - **Lifecycle:** Active
 - **CI:** Stale result (`ci.yml`)
 - **Description:** A modular GitHub portfolio dashboard with contribution stats, streaks, activity graphs, project health, CI status, and beautiful shareable cards\.
-- **Stats:** 1 stars · 56 open issues/PRs
+- **Stats:** 1 stars · 60 open issues/PRs
 - **Release:** CommitAtlas v0\.4\.0 — truthful under pressure (`v0.4.0`)
 
 ### Actions
